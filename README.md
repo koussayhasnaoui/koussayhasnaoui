@@ -68,6 +68,4 @@ Every pause saves a segment. One click exports the session as an image.
 
 <sub>**In progress:** LocalVideoStudio · Catchup · Tikra · Skon · Gym website</sub>
 
-<sub>**How I build:** I design the tools. Codex and Claude write the code under my direction.</sub>
-
 <sub>Demos use a made-up brand.</sub>
