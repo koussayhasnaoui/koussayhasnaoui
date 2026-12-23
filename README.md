@@ -1,4 +1,4 @@
-<a href="https://koussayhasnaoui.github.io/"><img src="assets/banner.svg" width="100%" alt="Koussay Hasnaoui. Motion designer and tool builder."></a>
+<a href="https://koussayhasnaoui.github.io/"><img src="assets/banner.svg" width="100%" alt="Not the plan. The fix."></a>
 
 I make motion for a living, and I build **After Effects panels** and **local AI apps** that take the repetitive work out of it.
 
